@@ -5,3 +5,10 @@ __pycache__/
 venv/
 .idea/
 .vscode/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+venv/
+.idea/
+.vscode/
